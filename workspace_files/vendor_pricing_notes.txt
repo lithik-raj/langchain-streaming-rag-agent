@@ -1,0 +1,8 @@
+Vendor Pricing & Renewal Notes (Internal Memo)
+=============================================
+Primary Cloud LLM Gateway:
+- Base seat license: $49 per seat per month
+- Annual commitment discount: 15% off total annual fee
+- Current team headcount requiring seats: 12 engineers
+- Support tier: Standard (included)
+Notes: Compare against real-time LangChain / OpenAI pricing updates if needed.

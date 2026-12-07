@@ -1,0 +1,5 @@
+region,units_sold,unit_price_usd,discount_pct
+North America,140,250,10
+Europe,95,250,5
+Asia Pacific,120,250,15
+Latin America,45,250,0
